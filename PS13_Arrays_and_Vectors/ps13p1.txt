@@ -1,0 +1,10 @@
+Honda Accord 27295.00
+Honda CRV 30100.00
+Toyota Camry 26420.00
+Toyota RAV4 28675.00
+Ford Mustang 31920.00
+Ford Escape 27995.00
+Chevy Malibu 25100.00
+Chevy Equinox 26600.00
+Nissan Altima 26370.00
+Jeep Wrangler 32190.00
